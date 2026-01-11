@@ -1,21 +1,39 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>Home</title>
-    </head>
-    <body>
-        <h1>VipeRRs are performers of the new generation.</h1>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="navbar">
         <p>
-            Home |
-            <a href="pages/gallery.html">RR photos</a> |
-            <a href="pages/contact.html"> Contact</a>
+            <a href="#" class="nav-link active">Home</a> | 
+            <a href="pages/gallery.html" class="nav-link">RR photos</a> | 
+            <a href="pages/contact.html" class="nav-link">Contact</a>
         </p>
-        <hr>
+    </div>
+    <hr>
 
-        <h2>about VipeRRs</h2>
-        <img src="photo/avatar.jpg" alt="RR photo" width="300">
+    <div class="container">
+        <h1 id="main-title">VipeRRs are performers of the new generation.</h1>
+        
+        <h2 class="section-title">about me</h2>
+        
+        <img src="photo/avatar.jpg" alt="RR photo" class="profile-photo"> 
+        
+        <div class="info-text">
+            <p>My name is <b>Andrew</b>. I am studying to become a QA Engineer.</p>
+            <p>My favorite artists are Kai Angel & 9mice, and this site is dedicated to them.</p>
+        </div>
 
-        <p>My name is Andrew. I am studying to become a QA Engineer.</p>
-        <p>My favorite artists are Kai Angel & 9mice, and this site is dedicated to them.</p>
-    </body>
+        <h3 class="section-title">My interests</h3>
+        <ul id="hobby-list">
+            <li>Music-artist</li>
+            <li>Workout</li>
+            <li>Monneyyyy</li>
+        </ul>
+    </div>
+
+</body>
 </html>
